@@ -1,0 +1,68 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+docs/
+REFACTORING_SUMMARY.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+main
+etl-api
+
+# Dependencies
+vendor/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+/tmp/
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Scripts (não necessários no container)
+scripts/
+
+# Frontend/Other
+prompt-validator/
+playground/
+node_modules/
+
+# Test files
+*_test.go
+test_*.go
+
+# Assets (se não forem necessários)
+assets/
+
+# Temporal config (se usar env vars)
+config/temporal-development.yaml
+
+# MinIO data
+minio_data/
+
+# Qdrant data
+qdrant_data/
+

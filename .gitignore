@@ -1,0 +1,7 @@
+.cursor
+docs/
+**/*/INNER_*.md
+INNER_*.md
+.env
+playground/
+.DS_Store

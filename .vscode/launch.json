@@ -1,0 +1,30 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug ETL-AI",
+      "type": "go",
+      "request": "launch",
+      "mode": "auto",
+      "program": "${workspaceFolder}/cmd/main.go",
+      "cwd": "${workspaceFolder}",
+      "args": ["${input:command}", "${input:subcommand}"]
+    }
+  ],
+  "inputs": [
+    {
+      "id": "command",
+      "type": "pickString",
+      "description": "Selecione o comando",
+      "options": ["worker", "execute", "tools", "api"],
+      "default": "worker"
+    },
+    {
+      "id": "subcommand",
+      "type": "pickString",
+      "description": "Selecione o subcomando",
+      "options": ["scraper", "embedding", "similarity", "db", "v1"],
+      "default": "scraper"
+    }
+  ]
+}
